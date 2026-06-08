@@ -100,6 +100,7 @@
 |      |           ***More Projects list is coming...!!!***           |                                                     |                                        |                                                       
 
 ---
+- [TWZRD Agent Intel](https://intel.twzrd.xyz) - Trust scoring MCP for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Free: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 ## ©️ Awesome LLM Projects License 🪪 
 
 Distributed under the MIT License. See `LICENSE` for more information.
