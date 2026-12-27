@@ -100,6 +100,7 @@
 |      |           ***More Projects list is coming...!!!***           |                                                     |                                        |                                                       
 
 ---
+- [IPtorch](https://iptorch.com/mechanical-prior-art-search) - Pay-per-run US and EP mechanical patent prior-art search and element-by-element claim charts, with a free MCP connector.
 ## ©️ Awesome LLM Projects License 🪪 
 
 Distributed under the MIT License. See `LICENSE` for more information.
